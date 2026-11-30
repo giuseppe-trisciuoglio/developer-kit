@@ -333,6 +333,9 @@
     },
     "zod-validation-utilities": {
       "path": "plugins/developer-kit-typescript/skills/zod-validation-utilities/SKILL.md"
+    },
+    "prove-it": {
+      "path": "plugins/developer-kit-core/skills/prove-it/SKILL.md"
     }
   }
 }
