@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Pending features in development
+- **New `prove-it` skill** (`developer-kit-core`): run the smallest real check that could prove a claim wrong before saying work is done, fixed or passing, show the evidence, and state what was checked and what was not. Vendored from the 100x Engineer Skill suite (MIT).
 
 ### Changed
 

@@ -109,6 +109,7 @@ Skills are specialized capabilities invoked with `/skill-name`. Each skill inclu
 | `drawio-logical-diagrams` | Create draw.io diagrams | Creating logical flow diagrams, system architecture, BPMN, UML, data flow |
 | `github-issue-workflow` | Resolve GitHub issues | User asks to resolve, implement, work on, fix, or close a GitHub issue |
 | `learn` | Extract project patterns | User asks to "learn from project", "extract project rules", "analyze conventions" |
+| `prove-it` | Verify before claiming done | User asks "is it done", "did you test it", or before committing / opening a PR |
 
 ### Example Usage
 
